@@ -1,0 +1,13 @@
+{
+  "states": ["q0", "q_accept"],
+  "input_alphabet": ["A", "B"],
+  "tape_alphabet": ["A", "B", "_"],
+  "blank_symbol": "_",
+  "initial_state": "q0",
+  "accept_states": ["q_accept"],
+  "transitions": {
+    "q0,A": ["q0", "A", "R"],
+    "q0,B": ["q0", "B", "R"],
+    "q0,_": ["q_accept", "_", "S"]
+  }
+}
